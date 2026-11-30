@@ -130,11 +130,16 @@ El proyecto de Enterprise Architect disponible en la rama se encuentra en [model
 | Daniel | | |
 | Fernando | | |
 
-## 10. Revisión cruzada
+## 10. Revisión cruzada y mejora
 
-| Observación del equipo revisor | Qué hicimos |
-| --- | --- |
-| | |
+La revisión externa fue realizada por [@Yesus-32](https://github.com/Yesus-32) y quedó registrada en el [comentario del PR #2](https://github.com/SistemasTecTlaxiaco/fundamentos-de-ingenieria-de-software-diagrama-de-clases-group-4/pull/2#issuecomment-7250383894). El revisor asignó 3/3 a los criterios 1 a 9 y 2/3 al criterio 10; la suma indicada es 29 de 30 puntos, no 29 por ciento. Esta evaluación entre equipos no sustituye la calificación del docente.
 
+| Observación del equipo revisor | Respuesta y justificación del equipo | Evidencia |
+| --- | --- | --- |
+| Criterios 1 a 9: 3/3, sin observaciones técnicas concretas. | Según la comprobación confirmada por la representante del equipo, se conserva el modelo presentado. No se modificaron clases, atributos, operaciones ni relaciones a raíz de esta evaluación porque el comentario no solicita un ajuste específico en esos criterios. | Secciones 1 a 9 de esta entrega, imagen del diagrama y proyecto editable enlazados en la sección 8. |
+| Criterio 10, Revisión cruzada y mejora: 2/3, sin explicación del descuento. | Se atendió la falta de registro de la revisión: se sustituyó el estado anterior de pendiente por esta bitácora, con el enlace a la evaluación, la respuesta y la justificación de conservar el modelo. El revisor no detalló el motivo del descuento; no se atribuye una corrección técnica que no fue solicitada ni realizada. | Esta sección 10 y el historial del mismo PR #2. |
 
-**Estado de la revisión cruzada:** pendiente de recibir observaciones de otro equipo. Nuestro equipo ya revisó la entrega internamente. La representante confirmó con el profesor que se puede entregar el modelo en formato `.eap` y [dejó constancia en el PR #2](https://github.com/SistemasTecTlaxiaco/fundamentos-de-ingenieria-de-software-diagrama-de-clases-group-4/pull/2).
+**Qué cambió y por qué:** se actualizó la documentación de la revisión cruzada para que la entrega refleje la evaluación externa que ya se recibió. La mejora realizada es documental; el modelo se conserva por la justificación anterior. No se afirma que el revisor haya retirado el descuento ni aprobado esta respuesta. Si proporciona una observación concreta adicional, se registrará su corrección o justificación en esta misma bitácora.
+
+La representante había confirmado con el profesor la aceptación del formato `.eap`, según la [constancia publicada en el PR #2](https://github.com/SistemasTecTlaxiaco/fundamentos-de-ingenieria-de-software-diagrama-de-clases-group-4/pull/2#issuecomment-6837265253).
+
