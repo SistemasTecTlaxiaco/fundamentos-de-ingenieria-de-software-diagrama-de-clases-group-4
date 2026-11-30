@@ -132,7 +132,7 @@ El proyecto de Enterprise Architect disponible en la rama se encuentra en [model
 
 ## 10. Revisión cruzada y mejora
 
-La revisión externa fue realizada por [@Yesus-32](https://github.com/Yesus-32) y quedó registrada en el [comentario del PR #2](https://github.com/SistemasTecTlaxiaco/fundamentos-de-ingenieria-de-software-diagrama-de-clases-group-4/pull/2#issuecomment-7250383894). El revisor asignó 3/3 a los criterios 1 a 9 y 2/3 al criterio 10; la suma indicada es 29 de 30 puntos, no 29 por ciento. Esta evaluación entre equipos no sustituye la calificación del docente.
+La revisión externa fue realizada por [@Yesus-32](https://github.com/Yesus-32) y quedó registrada en el [comentario del PR #2](https://github.com/SistemasTecTlaxiaco/fundamentos-de-ingenieria-de-software-diagrama-de-clases-group-4/pull/2). El revisor asignó 3/3 a los criterios 1 a 9 y 2/3 al criterio 10; la suma indicada es 29 de 30 puntos, no 29 por ciento. Esta evaluación entre equipos no sustituye la calificación del docente.
 
 | Observación del equipo revisor | Respuesta y justificación del equipo | Evidencia |
 | --- | --- | --- |
@@ -141,5 +141,4 @@ La revisión externa fue realizada por [@Yesus-32](https://github.com/Yesus-32) 
 
 **Qué cambió y por qué:** se actualizó la documentación de la revisión cruzada para que la entrega refleje la evaluación externa que ya se recibió. La mejora realizada es documental; el modelo se conserva por la justificación anterior. No se afirma que el revisor haya retirado el descuento ni aprobado esta respuesta. Si proporciona una observación concreta adicional, se registrará su corrección o justificación en esta misma bitácora.
 
-La representante había confirmado con el profesor la aceptación del formato `.eap`, según la [constancia publicada en el PR #2](https://github.com/SistemasTecTlaxiaco/fundamentos-de-ingenieria-de-software-diagrama-de-clases-group-4/pull/2#issuecomment-6837265253).
-
+La representante había confirmado con el profesor la aceptación del formato `.eap`, según la [constancia publicada en el PR #2](https://github.com/SistemasTecTlaxiaco/fundamentos-de-ingenieria-de-software-diagrama-de-clases-group-4/pull/2).
